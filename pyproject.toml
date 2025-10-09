@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "yt-tools"
+version = "0.1.0"
+description = "Simple tools using the YouTube Data API v3."
+authors = [
+    { name = "David Daminelli", email = "daviddaminelli@gmail.com" }
+]
+readme = "README.md"
+requires-python = ">=3.8"
+dependencies = [
+    "google-api-python-client",
+    "pandas"
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
